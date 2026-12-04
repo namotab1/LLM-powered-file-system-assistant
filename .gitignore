@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+
+# summaries created by the assistant while you experiment
+workspace/summaries/*
+!workspace/summaries/.gitkeep

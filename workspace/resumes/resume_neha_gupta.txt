@@ -1,0 +1,23 @@
+NEHA GUPTA
+QA Automation Engineer
+neha.gupta@example.com | +91-98400-00108 | Hyderabad, India
+
+SUMMARY
+QA automation engineer with 4 years of experience building reliable test suites for web and API products using Python.
+
+SKILLS
+- Test automation: Selenium, Playwright, pytest (Python)
+- API testing: Postman, REST Assured
+- CI: Jenkins, GitHub Actions
+- Practices: BDD, regression planning, exploratory testing
+
+EXPERIENCE
+QA Automation Engineer, ShopSphere (2022 - Present)
+- Built a pytest and Selenium framework in Python covering 400 end-to-end scenarios.
+- Cut regression runtime from 6 hours to 45 minutes with parallel execution.
+
+Manual QA Engineer, TestBridge (2020 - 2022)
+- Executed functional test plans and reported 300+ defects.
+
+EDUCATION
+- B.Tech in Computer Science, JNTU Hyderabad, 2020

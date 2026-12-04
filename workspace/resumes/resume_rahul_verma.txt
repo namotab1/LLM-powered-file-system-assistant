@@ -1,0 +1,23 @@
+RAHUL VERMA
+DevOps Engineer
+rahul.verma@example.com | +91-98300-00106 | Pune, India
+
+SUMMARY
+DevOps engineer with 6 years of experience in cloud infrastructure and automation. I write Python tools to automate deployments, monitoring and incident response.
+
+SKILLS
+- Cloud: AWS, Azure
+- Infrastructure: Terraform, Kubernetes, Docker, Ansible
+- Automation: Python, Bash, GitHub Actions, Jenkins
+- Monitoring: Prometheus, Grafana
+
+EXPERIENCE
+DevOps Engineer, CloudNine Systems (2020 - Present)
+- Wrote Python automation scripts that removed 20 hours of manual release work per month.
+- Managed a 40-node Kubernetes platform with 99.95 percent uptime.
+
+Systems Administrator, InfraWorks (2018 - 2020)
+- Automated server provisioning with Ansible and Bash.
+
+EDUCATION
+- B.Tech in Electronics, Pune Institute of Technology, 2018

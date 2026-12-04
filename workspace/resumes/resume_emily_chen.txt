@@ -1,0 +1,22 @@
+EMILY CHEN
+Senior Product Manager
+emily.chen@example.com | +1-555-0107 | Seattle, WA
+
+SUMMARY
+Product manager with 8 years of experience launching B2B SaaS products, from discovery to scale. Comfortable with data: I write my own SQL and run A/B tests.
+
+SKILLS
+- Product: roadmapping, discovery, A/B testing, pricing
+- Analytics: SQL, Amplitude, Looker
+- Tools: Jira, Figma, Confluence
+
+EXPERIENCE
+Senior Product Manager, CloudDesk (2020 - Present)
+- Owned the self-serve onboarding flow and raised activation from 31 to 47 percent.
+- Launched a usage-based pricing plan generating 2.1M dollars in new annual revenue.
+
+Product Manager, Workly (2016 - 2020)
+- Shipped the mobile app from zero to 120,000 monthly active users.
+
+EDUCATION
+- MBA, University of Washington, 2016
