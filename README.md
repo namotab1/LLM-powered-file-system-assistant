@@ -5,7 +5,7 @@ A command-line assistant where a large language model (LLM) answers questions ab
 - **Part A, `fs_tools.py`:** four file tools: `read_file`, `list_files`, `write_file`, `search_in_file`.
 - **Part B, `llm_file_assistant.py`:** the tool-calling loop, adapters for OpenAI-style and Anthropic (Claude) APIs, and a command-line interface.
 
-Demo video: _add your link here_
+Demo video: https://www.loom.com/share/ebf9d3b204934b1d951cb9c3e50d7f47
 
 ## How it works
 
@@ -53,8 +53,7 @@ fs-assistant/
 ├── tests/                         # 88 tests
 ├── requirements.txt
 ├── .env.example
-├── DEMO_SCRIPT.md                 # narration for the demo video
-└── README.md
+├── README.md                 
 ```
 
 ## Setup
